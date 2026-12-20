@@ -1,0 +1,7 @@
+{
+    "ignore_patterns": [
+        "*.tmp",
+        ".git",
+        "__pycache__"
+    ]
+}

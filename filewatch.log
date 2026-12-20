@@ -1,0 +1,14 @@
+2026-12-20 02:47:58 - INFO - Baseline saved successfully
+2026-12-20 02:49:12 - INFO - Continuous monitoring started
+2026-12-20 02:52:24 - INFO - MODIFIED: file1.txt
+2026-12-20 02:57:59 - INFO - DELETED: file1.txt
+2026-12-20 03:00:59 - INFO - Monitoring stopped by user
+2026-12-20 03:04:16 - INFO - Continuous monitoring started
+2026-12-20 03:04:16 - INFO - ADDED: week3_test.txt
+2026-12-20 03:04:16 - INFO - DELETED: file1.txt
+2026-12-20 03:06:15 - INFO - ADDED: newfile.txt
+2026-12-20 03:06:26 - INFO - MODIFIED: newfile.txt
+2026-12-20 03:07:42 - INFO - Monitoring stopped by user
+2026-12-20 03:09:04 - INFO - ADDED: week3_test.txt
+2026-12-20 03:09:04 - INFO - DELETED: file1.txt
+2026-12-20 03:25:18 - INFO - Baseline saved successfully
