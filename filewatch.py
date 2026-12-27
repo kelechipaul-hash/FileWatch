@@ -1,3 +1,4 @@
+
 import hashlib
 import json
 import argparse
@@ -77,7 +78,7 @@ def hash_file(path):
         return None
 
 
-def build_snapshot(folder, ignore_patterns):
+def build_snapshot(folder, ignore_patterns=()):
     snapshot = {}
     folder = Path(folder)
 
@@ -98,7 +99,7 @@ def build_snapshot(folder, ignore_patterns):
 
         for filename in files:
             path = Path(root) / filename
-            relative_path = str(path.relative_to(folder)).replace("\\", "/")
+            relative_path = str(path.relative_to(folder))
 
             if should_ignore(relative_path, ignore_patterns):
                 continue
